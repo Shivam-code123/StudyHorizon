@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NCERT Study Hub – Class 10 to 12</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#eef2fb;--card:rgba(255,255,255,.72);--tx:#0f1530;--mu:#55607f;--ac:#0891b2;--ac3:#7c3aed;--ac2:rgba(8,145,178,.12);--bd:rgba(80,100,160,.25);--back:linear-gradient(135deg,#7c3aed,#0891b2);--backtx:#fff;--on:#fff;--glow:rgba(124,58,237,.18)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#070b16;--card:rgba(20,28,52,.68);--tx:#e6ecff;--mu:#8e9bc4;--ac:#22d3ee;--ac3:#a78bfa;--ac2:rgba(34,211,238,.12);--bd:rgba(110,140,255,.24);--back:linear-gradient(135deg,#6d28d9,#0e7490);--backtx:#fff;--on:#04111f;--glow:rgba(34,211,238,.16)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#070b16;--card:rgba(20,28,52,.68);--tx:#e6ecff;--mu:#8e9bc4;--ac:#22d3ee;--ac3:#a78bfa;--ac2:rgba(34,211,238,.12);--bd:rgba(110,140,255,.24);--back:linear-gradient(135deg,#6d28d9,#0e7490);--backtx:#fff;--on:#04111f;--glow:rgba(34,211,238,.16)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:radial-gradient(60rem 30rem at 85% -10%,var(--glow),transparent 60%),radial-gradient(40rem 25rem at -10% 20%,rgba(167,139,250,.14),transparent 60%),linear-gradient(rgba(120,140,220,.07) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,rgba(120,140,220,.07) 1px,transparent 1px) 0 0/44px 44px,var(--bg);background-attachment:fixed;color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:22px 16px 8px;max-width:900px;margin:auto}
+h1{font-size:1.9rem;margin:0 0 6px;letter-spacing:-.02em;font-weight:800}h1 span{background:linear-gradient(90deg,var(--ac3),var(--ac));-webkit-background-clip:text;background-clip:text;color:transparent}header p{margin:0;color:var(--mu)}header p.sub{font:.8rem ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:var(--ac)}
+main{max-width:900px;margin:auto;padding:8px 16px 40px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:8px 0}
+.tab,.chip{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:8px 14px;border-radius:999px;font:inherit;font-size:.9rem;cursor:pointer;white-space:nowrap}
+.tab[aria-selected=true],.chip[aria-pressed=true]{background:linear-gradient(135deg,var(--ac3),var(--ac));border-color:transparent;color:var(--on);font-weight:600;box-shadow:0 0 18px var(--glow)}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 14px}
+.sep{width:1px;background:var(--bd);margin:0 4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 0 0 1px transparent,0 8px 30px -12px var(--glow);transition:transform .2s,border-color .2s}.box:hover{transform:translateY(-2px)}
+.box h3{margin:0 0 4px;font-size:1.02rem}.tag{font:600 .68rem ui-monospace,"SF Mono",Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--ac);background:var(--ac2);border:1px solid var(--bd);padding:3px 9px;border-radius:6px;display:inline-block;margin-bottom:8px}
+a.btn,button.btn{display:inline-block;margin-top:8px;background:linear-gradient(135deg,var(--ac3),var(--ac));color:var(--on);font-weight:600;box-shadow:0 6px 20px -8px var(--glow);border:0;border-radius:10px;padding:8px 14px;font:inherit;font-size:.9rem;text-decoration:none;cursor:pointer}
+.note{color:var(--mu);font-size:.85rem}
+.topic{margin:18px 0 8px;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.fc{perspective:900px;height:130px;cursor:pointer;border:0;background:none;padding:0;font:inherit;color:inherit;text-align:center}
+.in{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.fc.flip .in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;align-items:center;justify-content:center;padding:14px 12px 22px;border-radius:16px;border:1px solid var(--bd);background:var(--card);box-shadow:0 8px 30px -12px var(--glow);font-weight:500}
+.face.b{transform:rotateY(180deg);background:var(--back);color:var(--backtx);border-color:transparent;font-weight:600}
+.notes li{margin:4px 0}
+#chat{display:flex;flex-direction:column;gap:8px;min-height:240px;max-height:55vh;overflow-y:auto;padding:4px 0}
+.m{padding:9px 12px;border-radius:12px;max-width:88%;white-space:pre-wrap}
+.m.u{align-self:flex-end;background:linear-gradient(135deg,var(--ac3),var(--ac));color:var(--on)}.m.a{align-self:flex-start;background:var(--card);border:1px solid var(--bd)}
+.row{display:flex;gap:8px;margin-top:10px}
+input[type=text]{flex:1;min-width:0;padding:11px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit}
+.fc .face:not(.b)::after{content:"TAP TO FLIP";position:absolute;bottom:8px;right:12px;font:600 .58rem ui-monospace,Menlo,Consolas,monospace;letter-spacing:.1em;color:var(--ac);opacity:.75}
+.tab,.chip{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:border-color .2s,box-shadow .2s}
+.tab:hover,.chip:hover,.fc:hover .face:not(.b){border-color:var(--ac)}
+input[type=text]:focus{border-color:var(--ac);box-shadow:0 0 0 3px var(--ac2);outline:0}
+.tab:focus-visible,.chip:focus-visible,.fc:focus-visible,.btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.topic{font:600 .82rem ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:var(--ac);letter-spacing:.04em;text-transform:uppercase}
+.box h3{letter-spacing:-.01em}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><h1>NCERT<span> Study Hub</span></h1><p class="sub">&gt; class 10–12 · maths &amp; science · books · flashcards · notes · ai tutor</p></header>
+<main>
+<nav role="tablist" id="tabs"></nav>
+<div class="filters" id="filters"></div>
+<section id="books" hidden></section>
+<section id="cards" hidden></section>
+<section id="notes" hidden></section>
+<section id="ask" hidden>
+ <div id="chat" aria-live="polite"></div>
+ <div class="filters" id="sugg" style="margin:10px 0 0"></div>
+ <div class="row"><input type="text" id="q" placeholder="Ask a doubt, e.g. why is √2 irrational?"><button class="btn" id="send" style="margin:0">Ask</button></div>
+ <p class="note" id="chatnote">Answers are AI-generated. Cross-check with your NCERT book.</p>
+</section>
+<p class="note" style="margin-top:28px">Notes and flashcards are AI-made summaries to revise quickly, not a replacement for the textbook. PDFs are hosted by the official NCERT website.</p>
+</main>
+<script>
+var T=[
+{c:10,s:"Maths",b:"Maths",t:"Real Numbers",n:["Euclid’s division lemma: a = bq + r, 0 ≤ r < b.","Fundamental Theorem of Arithmetic: every composite number has a unique prime factorisation.","HCF × LCM = product of the two numbers.","√2, √3, √5 are irrational."],f:[["State Euclid’s division lemma","a = bq + r, where 0 ≤ r < b"],["HCF × LCM of two numbers equals?","Their product"]]},
+{c:10,s:"Maths",b:"Maths",t:"Quadratic Equations",n:["Standard form: ax² + bx + c = 0, a ≠ 0.","Roots: x = (−b ± √(b² − 4ac)) / 2a.","Discriminant D = b² − 4ac: D > 0 two real roots, D = 0 equal roots, D < 0 no real roots."],f:[["Quadratic formula?","x = (−b ± √(b² − 4ac)) / 2a"],["When are roots equal?","When the discriminant D = 0"]]},
+{c:10,s:"Maths",b:"Maths",t:"Trigonometry",n:["sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ; 1 + cot²θ = cosec²θ.","sin 0°, 30°, 45°, 60°, 90° = 0, ½, 1/√2, √3/2, 1.","tan θ = sin θ / cos θ."],f:[["Value of sin 30°?","1/2"],["1 + tan²θ = ?","sec²θ"]]},
+{c:10,s:"Science",b:"Science",t:"Chemical Reactions",n:["A balanced equation obeys conservation of mass.","Types: combination, decomposition, displacement, double displacement, redox.","Corrosion and rancidity are everyday oxidation reactions."],f:[["Name the 5 types of reactions","Combination, decomposition, displacement, double displacement, redox"],["Why balance equations?","To satisfy the law of conservation of mass"]]},
+{c:10,s:"Science",b:"Science",t:"Electricity",n:["Ohm’s law: V = IR.","Resistance: R = ρl/A.","Series: R = R₁ + R₂. Parallel: 1/R = 1/R₁ + 1/R₂.","Power P = VI = I²R; heat H = I²Rt."],f:[["Formula for resistance of a wire?","R = ρl/A"],["Heating effect of current?","H = I²Rt"]]},
+{c:10,s:"Science",b:"Science",t:"Life Processes",n:["Four key processes: nutrition, respiration, transportation, excretion.","Aerobic respiration: glucose → CO₂ + H₂O + lots of energy. Anaerobic gives less energy.","Human heart has four chambers, keeping oxygenated and deoxygenated blood separate."],f:[["How many chambers in the human heart?","Four"],["Energy currency of the cell?","ATP"]]},
+{c:11,s:"Maths",b:"Maths",t:"Sets",n:["Union, intersection, difference, complement.","n(A ∪ B) = n(A) + n(B) − n(A ∩ B).","Power set of a set with n elements has 2ⁿ subsets."],f:[["Number of subsets of a set with n elements?","2ⁿ"],["n(A ∪ B) = ?","n(A) + n(B) − n(A ∩ B)"]]},
+{c:11,s:"Maths",b:"Maths",t:"Limits and Derivatives",n:["lim (x→0) sin x / x = 1.","d/dx (xⁿ) = n·xⁿ⁻¹.","Product rule: (uv)′ = u′v + uv′; quotient rule: (u/v)′ = (u′v − uv′)/v²."],f:[["Derivative of xⁿ?","n·xⁿ⁻¹"],["lim sin x / x as x→0?","1"]]},
+{c:11,s:"Science",b:"Physics",t:"Laws of Motion",n:["First law: a body keeps its state unless a net force acts (inertia).","Second law: F = ma = dp/dt.","Third law: every action has an equal and opposite reaction.","Impulse = FΔt = change in momentum."],f:[["Newton’s second law?","F = ma (rate of change of momentum)"],["Impulse equals?","Change in momentum, FΔt"]]},
+{c:11,s:"Science",b:"Chemistry",t:"Mole Concept",n:["1 mole = 6.022 × 10²³ particles (Avogadro’s number).","Moles = mass / molar mass.","Molarity M = moles of solute / litres of solution."],f:[["Avogadro’s number?","6.022 × 10²³ per mole"],["Define molarity","Moles of solute per litre of solution"]]},
+{c:12,s:"Maths",b:"Maths",t:"Matrices and Determinants",n:["Order m × n; matrix product AB needs columns of A = rows of B.","AB ≠ BA in general; (AB)ᵀ = BᵀAᵀ.","A⁻¹ = adj(A) / |A|, exists only if |A| ≠ 0."],f:[["When does A⁻¹ exist?","When |A| ≠ 0 (non-singular)"],["(AB)ᵀ = ?","BᵀAᵀ"]]},
+{c:12,s:"Maths",b:"Maths",t:"Continuity and Differentiability",n:["f is continuous at a if LHL = RHL = f(a).","Differentiable implies continuous, not the other way round.","Chain rule: dy/dx = (dy/du)(du/dx)."],f:[["Condition for continuity at x = a?","LHL = RHL = f(a)"],["Differentiable ⇒ ?","Continuous (but not conversely)"]]},
+{c:12,s:"Science",b:"Physics",t:"Electrostatics",n:["Coulomb’s law: F = k q₁q₂ / r².","Electric field E = F/q; potential V = W/q.","Gauss’s law: total flux = q(enclosed) / ε₀."],f:[["Coulomb’s law?","F = k q₁q₂ / r²"],["Gauss’s law?","Flux = q(enclosed) / ε₀"]]},
+{c:12,s:"Science",b:"Chemistry",t:"Electrochemistry",n:["E°cell = E°cathode − E°anode.","Nernst equation relates cell potential to concentration.","Faraday’s laws: mass deposited ∝ charge passed."],f:[["E°cell formula?","E°cathode − E°anode"],["Faraday’s first law?","Mass deposited is proportional to charge passed"]]},
+{c:12,s:"Science",b:"Biology",t:"Principles of Inheritance",n:["Mendel’s laws: dominance, segregation, independent assortment.","Monohybrid phenotypic ratio 3:1; dihybrid 9:3:3:1.","A test cross reveals whether an individual is homozygous or heterozygous."],f:[["Dihybrid phenotypic ratio?","9:3:3:1"],["Purpose of a test cross?","To find out if a dominant-phenotype organism is homozygous or heterozygous"]]}
+];
+var BOOKS=[[10,"Mathematics"],[10,"Science"],[11,"Mathematics"],[11,"Physics"],[11,"Chemistry"],[11,"Biology"],[12,"Mathematics"],[12,"Physics"],[12,"Chemistry"],[12,"Biology"]];
+var st={tab:"books",c:0,s:""};
+var $=function(i){return document.getElementById(i)};
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}
+function chip(label,on,fn){var b=el("button","chip",label);b.setAttribute("aria-pressed",on);b.onclick=fn;return b}
+var TABS=[["books","📚 Books"],["cards","🃏 Flashcards"],["notes","📝 Notes"],["ask","🤖 Ask AI"]];
+function render(){
+ var tabs=$("tabs");tabs.textContent="";
+ TABS.forEach(function(t){var b=el("button","tab",t[1]);b.setAttribute("role","tab");b.setAttribute("aria-selected",st.tab===t[0]);b.onclick=function(){st.tab=t[0];render()};tabs.appendChild(b)});
+ var f=$("filters");f.textContent="";
+ if(st.tab!=="ask"){
+  [0,10,11,12].forEach(function(c){f.appendChild(chip(c?"Class "+c:"All classes",st.c===c,function(){st.c=c;render()}))});
+  f.appendChild(el("span","sep"));
+  [["","All"],["Maths","Maths"],["Science","Science"]].forEach(function(s){f.appendChild(chip(s[1],st.s===s[0],function(){st.s=s[0];render()}))});
+ }
+ ["books","cards","notes","ask"].forEach(function(k){$(k).hidden=st.tab!==k});
+ if(st.tab==="books")books();if(st.tab==="cards")cards();if(st.tab==="notes")notes();
+}
+function list(){return T.filter(function(x){return(!st.c||x.c===st.c)&&(!st.s||x.s===st.s)})}
+function books(){
+ var h=$("books");h.textContent="";var g=el("div","grid");
+ BOOKS.filter(function(b){return(!st.c||b[0]===st.c)&&(!st.s||(st.s==="Maths")===(b[1]==="Mathematics"))}).forEach(function(b){
+  var d=el("div","box");d.appendChild(el("span","tag","Class "+b[0]));d.appendChild(el("h3","","NCERT "+b[1]));
+  var a=el("a","btn","Open PDFs on NCERT");a.href="https://ncert.nic.in/textbook.php";a.target="_blank";a.rel="noopener";d.appendChild(a);g.appendChild(d)});
+ h.appendChild(g);h.appendChild(el("p","note","Tip: on the NCERT page choose the class, then the subject, to download chapter-wise PDFs for free."));
+}
+function cards(){
+ var h=$("cards");h.textContent="";var l=list();
+ if(!l.length){h.appendChild(el("p","note","No topics for this filter yet."));return}
+ var r=el("button","btn","Flip all back");r.onclick=function(){document.querySelectorAll(".fc").forEach(function(x){x.classList.remove("flip")})};h.appendChild(r);
+ l.forEach(function(x){
+  h.appendChild(el("div","topic","Class "+x.c+" · "+x.b+" · "+x.t));
+  var g=el("div","cards");
+  x.f.forEach(function(p){
+   var b=el("button","fc");b.setAttribute("aria-label","Flashcard: tap to flip");
+   var i=el("div","in");i.appendChild(el("div","face",p[0]));i.appendChild(el("div","face b",p[1]));b.appendChild(i);
+   b.onclick=function(){b.classList.toggle("flip")};g.appendChild(b)});
+  h.appendChild(g)});
+}
+function notes(){
+ var h=$("notes");h.textContent="";var l=list();
+ if(!l.length){h.appendChild(el("p","note","No topics for this filter yet."));return}
+ var g=el("div","grid");
+ l.forEach(function(x){var d=el("div","box notes");d.appendChild(el("span","tag","Class "+x.c+" · "+x.b));d.appendChild(el("h3","",x.t));
+  var u=el("ul");x.n.forEach(function(s){u.appendChild(el("li","",s))});d.appendChild(u);g.appendChild(d)});
+ h.appendChild(g);
+}
+/* AI chat */
+var hist=[],busy=false,sample=null;
+var SYS="You are a friendly tutor for Indian students in class 10 to 12 studying NCERT maths and science (physics, chemistry, biology). Explain simply and briefly with short steps and one example where useful. Use plain text, no markdown tables. If a question is outside school studies, politely steer back. Conversation so far follows.\n\n";
+function add(cls,t){var m=el("div","m "+cls,t);$("chat").appendChild(m);$("chat").scrollTop=1e9;return m}
+async function send(){
+ var q=$("q").value.trim();if(!q||busy)return;
+ if(!sample){add("a","The AI tutor is not available in this view. Open the page inside Claude to use it.");return}
+ $("q").value="";add("u",q);hist.push({role:"user",content:q});
+ var msgs=hist.map(function(m,i){return i===0?{role:"user",content:SYS+m.content}:m});
+ var out=add("a","Thinking…");busy=true;$("send").disabled=true;
+ try{
+  var r=await sample(msgs,{cache:false,onText:function(e){out.textContent=e.text;$("chat").scrollTop=1e9}});
+  out.textContent=r.text;hist.push({role:"assistant",content:r.text});
+ }catch(e){hist.pop();out.textContent=e&&e.code==="rate_limited"?"Too many questions at once. Please wait a moment and try again.":"Could not get an answer. Please try again."}
+ busy=false;$("send").disabled=false;
+}
+$("send").onclick=send;$("q").onkeydown=function(e){if(e.key==="Enter")send()};
+add("a","Hi! Ask me any maths or science doubt from class 10–12.");
+["Explain Ohm’s law simply","Why is √2 irrational?","Tips to revise chemistry"].forEach(function(s){$("sugg").appendChild(chip(s,false,function(){$("q").value=s;send()}))});
+render();
+(async function(){try{if(window.claude&&claude.use){sample=await claude.use("sample")}}catch(e){}})();
+</script>
+</body>
+</html>
